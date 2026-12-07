@@ -1,0 +1,8 @@
+customer_id,first_name,email,status,age
+1,Ana,ana@example.com,active,34
+2,Ben,ben@example.com,active,41
+3,Cara,not-an-email,inactive,29
+4,Dan,dan@example.com,active,150
+5,Eli,eli@example.com,pending,38
+5,Eli,eli@example.com,active,38
+6,,fay@example.com,active,26
